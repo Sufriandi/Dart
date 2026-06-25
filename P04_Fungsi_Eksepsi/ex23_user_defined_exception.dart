@@ -14,9 +14,9 @@ void main(List<String> args) {
       throw NegativeError();
     }
     print('Anda memasukkan nilai $a.');
-  } on FormatException catch (exception) {
+  } on FormatException {
     print('SALAH: nilai yang dimasukkan bukan bilangan.');
-  } on NegativeError catch (exception) {
+  } on NegativeError {
     print('SALAH: anda memasukkan nilai negatif.');
   } catch (exception) {
     print('SALAH: terjadi eksepsi bertipe $exception.');

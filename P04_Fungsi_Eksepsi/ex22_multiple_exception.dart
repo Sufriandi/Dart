@@ -9,11 +9,11 @@ stdout.write('Masukkan nilai b: ');
 b = int.parse(stdin.readLineSync() ?? '0');
 c = a ~/ b;
 print('$a ~/ $b = $c');
-} on FormatException catch (exception, stackTrace) {
+} on FormatException {
 print('SALAH: nilai yang dimasukkan bukan bilangan.');
-} on IntegerDivisionByZeroException catch (exception, stackTrace) {
+} on IntegerDivisionByZeroException {
 print('SALAH: terjadi pembagian dengan nilai nol.');
-} catch (exception, stackTrace) {
+} catch (exception) {
 print('SALAH: terjadi eksepsi bertipe $exception.');
 } finally {
 print('Selesai...');

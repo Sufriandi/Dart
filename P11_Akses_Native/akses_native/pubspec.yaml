@@ -1,0 +1,24 @@
+name: akses_native
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.1       # Untuk Tel & Browser (main.dart)
+  flutter_sms: ^3.0.0        # Untuk SMS (main2.dart)
+  flutter_contacts: ^1.1.9   # Perbaikan: Menggunakan format standard SemVer 3 digit agar tidak error
+  permission_handler: ^11.3.1 # Pembantu izin Kontak (main3.dart)
+  image_picker: ^1.1.2       # Untuk Kamera (main4.dart)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
